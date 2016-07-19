@@ -1,4 +1,5 @@
 Welcome to the GoogleSearchCSharp wiki!
+> Note: The screenshots mentioned in the code can be found in the Docs folder.
 
 1. Install Specflow extension for Visual Studio. See INSTALLATION AND SETUP section at http://www.specflow.org/getting-started/
 
