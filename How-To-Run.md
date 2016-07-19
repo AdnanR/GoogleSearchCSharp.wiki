@@ -6,5 +6,5 @@ Welcome to the GoogleSearchCSharp wiki!
 2. Open solution in Visual Studio 2015 and Install Nuget package for the solution as in the screenshot below
 ![Nuget Packages](https://github.com/AdnanR/GoogleSearchCSharp/blob/master/docs/NuGet%20Packages.PNG)
 
-3. Run the tests from Test Explorer
+3. Run the tests from Test Explorer (bottom window in screenshot)
 ![Test Explorer](https://github.com/AdnanR/GoogleSearchCSharp/blob/master/docs/testExplorer.PNG)
